@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/app",
+      "destination": "https://https://sites.google.com/view/varsoviafit/varsovia",
+      "permanent": false
+    }
+  ]
+}
